@@ -1,0 +1,17 @@
+#root {
+  /* max-width: 1280px; */
+  margin: 0 ;
+  padding: 0;
+  text-align: center;
+  
+}
+.custom-navbar{
+    width: 100vw;  /* Force full viewport width */
+  margin: 0;
+  padding: 0;
+}
+
+/* placeholder color for darkmode */
+.dark-placeholder::placeholder{
+  color: #ccc;
+}
